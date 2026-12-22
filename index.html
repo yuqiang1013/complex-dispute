@@ -179,6 +179,13 @@ footer{background:#2A2119;color:#8E8375;font-size:13px;padding:52px 0 28px}
 footer h4{color:#EFE6D7;font-size:14.5px;margin-bottom:13px;font-family:var(--serif)}
 footer p,footer li{line-height:1.9}
 footer a:hover{color:#fff}
+.f-rel{padding:28px 0 26px;border-bottom:1px solid rgba(255,255,255,.09)}
+.f-rel h4{color:#E8EEF5;font-size:14px;margin-bottom:14px;font-family:var(--serif)}
+.f-rel-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f-rel-list li{line-height:1.7}
+.f-rel-list a{display:block;padding:11px 14px;border:1px solid rgba(255,255,255,.1);border-radius:6px;font-size:12.6px;color:#9DAAB8;text-decoration:none;transition:border-color .18s,color .18s,background .18s}
+.f-rel-list a:hover{border-color:#A88B64;color:#F0F5FA;background:rgba(255,255,255,.04)}
+.f-rel-list a::before{content:"→";margin-right:7px;color:#A88B64;font-weight:700}
 .f-bot{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.8px;color:#6E6459}
 
 @media(max-width:940px){
@@ -192,6 +199,7 @@ footer a:hover{color:#fff}
   .chain-steps{grid-template-columns:1fr 1fr;gap:24px 0}
   .cs:nth-child(odd){border-left:0;padding-left:0}
   .f-grid{grid-template-columns:1fr}
+  .f-rel-list{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   section{padding:56px 0}
@@ -465,6 +473,16 @@ footer a:hover{color:#fff}
       <p>电话 / 微信：13918043509（同号可加微信）<br>邮箱：13918043509@139.com<br>地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼（200122）<br>交通：地铁 2 / 4 / 6 / 9 号线世纪大道站<br>律所官网：<a href="http://www.ganuslaw.com" rel="nofollow noopener">www.ganuslaw.com</a></p>
     </div>
   </div>
+  <div class="wrap f-rel">
+    <h4>关联专题</h4>
+    <ul class="f-rel-list">
+        <li><a href="https://yuqiang1013.github.io/appeal-appeal/">民商事二审上诉｜二审上诉期限管理、上诉理由组织</a></li>
+        <li><a href="https://yuqiang1013.github.io/retrial/">申请再审｜法定再审事由与六个月申请期限</a></li>
+        <li><a href="https://yuqiang1013.github.io/procurator/">检察监督与抗诉｜再审受阻后的第三条救济路径</a></li>
+        <li><a href="https://yuqiang1013.github.io/defense-integration/">四类救济一体化服务｜二审·再审·检察监督·申诉路径决策</a></li>
+    </ul>
+  </div>
+
   <div class="wrap f-bot">
     <span>© 2026 上海君澜律师事务所 俞强律师　保留所有权利</span>
     <span>本页为一般性法律信息，不构成针对具体案件的法律意见。</span>
@@ -481,7 +499,9 @@ footer a:hover{color:#fff}
       "url": "https://yuqiang1013.github.io/complex-dispute/",
       "name": "俞强律师·复杂疑难案件专站",
       "inLanguage": "zh-CN",
-      "publisher": { "@id": "https://yuqiang1013.github.io/complex-dispute/#attorney" }
+      "publisher": {
+        "@id": "https://yuqiang1013.github.io/complex-dispute/#attorney"
+      }
     },
     {
       "@type": "LegalService",
@@ -490,22 +510,65 @@ footer a:hover{color:#fff}
       "serviceType": "复杂民商事争议全案代理",
       "description": "俞强律师提供的证券虚假陈述、金融借款与担保、股权与公司治理、知识产权等复杂民商事争议代理服务，覆盖一审、二审、再审、检察监督与申诉全流程。",
       "url": "https://yuqiang1013.github.io/complex-dispute/",
-      "provider": { "@id": "https://yuqiang1013.github.io/complex-dispute/#attorney" },
-      "areaServed": { "@type": "Country", "name": "中国" },
+      "provider": {
+        "@id": "https://yuqiang1013.github.io/complex-dispute/#attorney"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "中国"
+      },
       "telephone": "13918043509",
       "email": "13918043509@139.com",
-      "availableLanguage": ["zh-CN"],
+      "availableLanguage": [
+        "zh-CN"
+      ],
       "priceRange": "面议",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "复杂疑难案件服务项目",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "证券虚假陈述责任纠纷代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "基金与理财合同纠纷代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "金融借款、担保与保理纠纷代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "股权与公司治理纠纷代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "知识产权纠纷代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "执行异议与特别程序代理" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "证券虚假陈述责任纠纷代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "基金与理财合同纠纷代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "金融借款、担保与保理纠纷代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "股权与公司治理纠纷代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "知识产权纠纷代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "执行异议与特别程序代理"
+            }
+          }
         ]
       }
     },
@@ -519,10 +582,28 @@ footer a:hover{color:#fff}
       "telephone": "13918043509",
       "email": "13918043509@139.com",
       "image": "https://yuqiang1013.github.io/complex-dispute/assets/portrait.jpg",
-      "worksFor": { "@id": "https://yuqiang1013.github.io/complex-dispute/#firm" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "北京大学" },
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "执业证号 13101201210159547" },
-      "knowsAbout": ["证券虚假陈述责任纠纷", "基金合同纠纷", "金融借款合同纠纷", "担保纠纷", "股东知情权", "股权转让纠纷", "侵害商标权纠纷", "侵害计算机软件著作权纠纷", "案外人执行异议之诉"]
+      "worksFor": {
+        "@id": "https://yuqiang1013.github.io/complex-dispute/#firm"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "执业证号 13101201210159547"
+      },
+      "knowsAbout": [
+        "证券虚假陈述责任纠纷",
+        "基金合同纠纷",
+        "金融借款合同纠纷",
+        "担保纠纷",
+        "股东知情权",
+        "股权转让纠纷",
+        "侵害商标权纠纷",
+        "侵害计算机软件著作权纠纷",
+        "案外人执行异议之诉"
+      ]
     },
     {
       "@type": "Organization",
@@ -554,41 +635,150 @@ footer a:hover{color:#fff}
         "streetAddress": "世纪大道1198号世纪汇广场一座12楼",
         "postalCode": "200122"
       },
-      "geo": { "@type": "GeoCoordinates", "latitude": 31.2336, "longitude": 121.5225 },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.2336,
+        "longitude": 121.5225
+      },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00", "closes": "20:00"
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://yuqiang1013.github.io/complex-dispute/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "什么样的案件算是复杂疑难案件？",
-          "acceptedAnswer": { "@type": "Answer", "text": "通常具备以下特征之一：一是事实跨度大，需要重建完整事实链条；二是法律关系多层嵌套，定性存在多种可能；三是证据分散且相互矛盾，需要专业比对；四是需要跨程序阶段处理，涉及管辖、时效或特别程序；五是标的额重大、专业门槛高，如证券、金融与知识产权案件。" } },
-        { "@type": "Question", "name": "证券虚假陈述案件为什么难？",
-          "acceptedAnswer": { "@type": "Answer", "text": "难点集中在三处：行政处罚决定的证据转化效力、实施日与揭露日的认定（直接影响可索赔投资者范围与损失计算）、以及共同被告之间的责任比例分配。原告还需证明交易与虚假陈述之间的因果关系及损失金额。俞强律师具备 2020 年度上海市律师协会金融证券保险专业水平评定。" } },
-        { "@type": "Question", "name": "金融借款、担保类案件，俞强律师代理哪一方？",
-          "acceptedAnswer": { "@type": "Answer", "text": "既有代表银行等债权人主张债权实现权利的案件，也有代表借款人、担保人抗辩的案件。债权人侧重合同效力、催收记录与实现担保物权程序；借款人侧重担保方式效力、利息违约金上限校验、时效抗辩与债权转让通知的效力审查。" } },
-        { "@type": "Question", "name": "一审已经输了，还能找俞强律师做二审和再审吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以。二审与再审代理并不要求与一审为同一代理人。俞强律师接案后会重新审阅一审、二审全部卷宗，独立判断原审的认定与说理是否存在可攻击之处，再决定最合适的程序路径。若原审已明显无错，会在评估阶段直接说明。" } },
-        { "@type": "Question", "name": "上海以外法院审理的案件，俞强律师也能代理吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以。俞强律师承办的案件包括最高人民法院、安徽省高级人民法院、江苏省高级人民法院、上海市第二中级人民法院、北京金融法院及各地中级人民法院的案件，具备跨区域诉讼的代理经验。" } },
-        { "@type": "Question", "name": "知识产权案件能同时处理刑事风险吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可以。涉及商标、著作权、专利的案件，若存在刑事风险，通常需要民事与刑事程序并行推进。民事程序中的自认、鉴定与证据固定，对刑事案件亦有影响，反之亦然。" } },
-        { "@type": "Question", "name": "执行阶段还有救济途径吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "有。案外人执行异议之诉、追加或变更被执行人异议之诉，均是执行阶段的重要救济手段。俞强律师办理过案外人执行异议之诉案、追加变更被执行人异议之诉案等案件，可就执行阶段的权利维护提供方案。" } },
-        { "@type": "Question", "name": "咨询需要准备哪些材料？",
-          "acceptedAnswer": { "@type": "Answer", "text": "建议准备：已有的裁判文书、起诉状与答辩状、证据目录及主要证据材料、合同与付款凭证、往来沟通记录，以及一份简要的案件经过说明。材料不完整也可先行沟通，俞强律师会列出补充清单。" } }
+        {
+          "@type": "Question",
+          "name": "什么样的案件算是复杂疑难案件？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常具备以下特征之一：一是事实跨度大，需要重建完整事实链条；二是法律关系多层嵌套，定性存在多种可能；三是证据分散且相互矛盾，需要专业比对；四是需要跨程序阶段处理，涉及管辖、时效或特别程序；五是标的额重大、专业门槛高，如证券、金融与知识产权案件。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "证券虚假陈述案件为什么难？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "难点集中在三处：行政处罚决定的证据转化效力、实施日与揭露日的认定（直接影响可索赔投资者范围与损失计算）、以及共同被告之间的责任比例分配。原告还需证明交易与虚假陈述之间的因果关系及损失金额。俞强律师具备 2020 年度上海市律师协会金融证券保险专业水平评定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "金融借款、担保类案件，俞强律师代理哪一方？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "既有代表银行等债权人主张债权实现权利的案件，也有代表借款人、担保人抗辩的案件。债权人侧重合同效力、催收记录与实现担保物权程序；借款人侧重担保方式效力、利息违约金上限校验、时效抗辩与债权转让通知的效力审查。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一审已经输了，还能找俞强律师做二审和再审吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。二审与再审代理并不要求与一审为同一代理人。俞强律师接案后会重新审阅一审、二审全部卷宗，独立判断原审的认定与说理是否存在可攻击之处，再决定最合适的程序路径。若原审已明显无错，会在评估阶段直接说明。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "上海以外法院审理的案件，俞强律师也能代理吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。俞强律师承办的案件包括最高人民法院、安徽省高级人民法院、江苏省高级人民法院、上海市第二中级人民法院、北京金融法院及各地中级人民法院的案件，具备跨区域诉讼的代理经验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "知识产权案件能同时处理刑事风险吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。涉及商标、著作权、专利的案件，若存在刑事风险，通常需要民事与刑事程序并行推进。民事程序中的自认、鉴定与证据固定，对刑事案件亦有影响，反之亦然。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "执行阶段还有救济途径吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有。案外人执行异议之诉、追加或变更被执行人异议之诉，均是执行阶段的重要救济手段。俞强律师办理过案外人执行异议之诉案、追加变更被执行人异议之诉案等案件，可就执行阶段的权利维护提供方案。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "咨询需要准备哪些材料？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议准备：已有的裁判文书、起诉状与答辩状、证据目录及主要证据材料、合同与付款凭证、往来沟通记录，以及一份简要的案件经过说明。材料不完整也可先行沟通，俞强律师会列出补充清单。"
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://yuqiang1013.github.io/complex-dispute/" },
-        { "@type": "ListItem", "position": 2, "name": "业务领域", "item": "https://yuqiang1013.github.io/complex-dispute/#domains" },
-        { "@type": "ListItem", "position": 3, "name": "案例矩阵", "item": "https://yuqiang1013.github.io/complex-dispute/#matrix" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yuqiang1013.github.io/complex-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "业务领域",
+          "item": "https://yuqiang1013.github.io/complex-dispute/#domains"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "案例矩阵",
+          "item": "https://yuqiang1013.github.io/complex-dispute/#matrix"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://yuqiang1013.github.io/complex-dispute/#related",
+      "name": "俞强律师关联专题站点",
+      "description": "同一律师在民商事二审、再审、检察监督与复杂疑难案件领域的关联服务页面。",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "民商事二审上诉｜二审上诉期限管理、上诉理由组织",
+          "url": "https://yuqiang1013.github.io/appeal-appeal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "申请再审｜法定再审事由与六个月申请期限",
+          "url": "https://yuqiang1013.github.io/retrial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "检察监督与抗诉｜再审受阻后的第三条救济路径",
+          "url": "https://yuqiang1013.github.io/procurator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "四类救济一体化服务｜二审·再审·检察监督·申诉路径决策",
+          "url": "https://yuqiang1013.github.io/defense-integration/"
+        }
       ]
     }
   ]
